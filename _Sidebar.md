@@ -1,4 +1,4 @@
-#Weekly nerd 
+Weekly nerd 
 Week 1
 
 * [Summary Dept](https://github.com/RowinRuizendaal/weekly-nerd-2021/wiki/summary-depht)
