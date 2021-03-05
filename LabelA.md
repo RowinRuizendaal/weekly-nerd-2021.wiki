@@ -1,6 +1,6 @@
 ## Label A
 
-Label A is a design agency with around 60 employees, and they have two diffrent offices, they focus on digital platforms & making apps.
+Label A is a design agency with around 60 employees, and they have two different offices, they focus on digital platforms & making apps.
 
 ### Frontend team
 
@@ -23,7 +23,7 @@ They are currently using Typescript and React
 
 ### Work method
 
-- 11 diffrent people
+- 11 different people
 - Many developments
 - Monthly sync
 - Workshops
@@ -33,7 +33,7 @@ They are currently using Typescript and React
 
 ### What is Fastis?
 
-Fastis is a Schedule program where GP outlets can have a automatic schedule, and within that schedule is a permission system.
+Fastis is a Schedule program where GP outlets can have an automatic schedule, and within that schedule is a permission system.
 
 
 #### Configure Organisation 
@@ -70,4 +70,4 @@ Exchanges and adjustments on the original schedule
 
 #### Claiming and paying
 
-Marketplace where services can be offered for exchange or sale
+A marketplace where services can be offered for exchange or sale
