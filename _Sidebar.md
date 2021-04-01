@@ -9,9 +9,9 @@ Week 1
 
 Week 2
 
-* [Summary ... ]()
-* [Summary ... ]()
-* [Summary ...]()
+* [Summary Build in Amsterdam](https://github.com/RowinRuizendaal/weekly-nerd-2021/wiki/summary-bia)
+* [Summary Triple](https://github.com/RowinRuizendaal/weekly-nerd-2021/wiki/summary-triple)
+* [Awnser question](https://github.com/RowinRuizendaal/weekly-nerd-2021/wiki/week2-question)
 
 
 Week 3
