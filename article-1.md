@@ -1,16 +1,16 @@
 # SQL vs NoSQL
 
-During my previous project and the current project for this Minor, I have used diffrent NoSQL programs and I ahve also used the 'old' SQL version where you can do actually the same as the NoSQL version, but besides that there is a diffrent with these two, in this article I will try to figure out what the main diffrence is between these two and when to use them.
+During my previous project and the current project for this Minor, I have used different NoSQL programs and I have also used the 'old' SQL version where you can do actually the same as the NoSQL version, but besides that, there is a difference with these two, in this article I will try to figure out what the main difference is between these two and when to use them.
 
 
 
 ## Some things to keep in mind when looking at SQL and NoSQL:
 
-1. SQL databases are relational, noSQL are non-relational
-2. SQL databases use structured query language and have a predefined schema, noSQL databases have dynamic schemas for unstructured data
+1. SQL databases are relational, NoSQL is non-relational
+2. SQL databases use structured query language and have a predefined schema, NoSQL databases have dynamic schemas for unstructured data
 3. SQL databases are vertically scalable, NoSQL databases are horizontally scalable
-4. SQL databases are table based, while NoSQL databases are document, key-value, graph or wide-column stores.
-5. SQL databases are better for multi-row transaction, NoSQl are better for unstructured data like documents or JSON.
+4. SQL databases are table-based, while NoSQL databases are document, key-value, graph, or wide-column stores.
+5. SQL databases are better for multi-row transactions, NoSQL is better for unstructured data like documents or JSON.
 
 
 ## Getting data from SQL and NoSQL:
@@ -21,14 +21,14 @@ some examples to get data from a SQL database:
 ### Select all
 
 ```SQL
-SELECT * FROM Customers; --Getting all customers from the customers table 
+SELECT * FROM Customers; --Getting all customers from the customer's table 
   
 ```
 
 ### Where
 
 ```SQL
-SELECT * FROM Customers where CustomerID = 1;  --Getting all customers from the customers table where id = 1 
+SELECT * FROM Customers where CustomerID = 1;  --Getting all customers from the Customers table where id = 1 
   
 ```
 
@@ -169,24 +169,24 @@ WHERE <output array field> IN (SELECT *
 
 ### SQL
 
-SQL databases are using the structured query language (SQL) for defining and manipulationg data.
+SQL databases are using the structured query language (SQL) for defining and manipulating data.
 
 ### NoSQL
 
-NoSQl has their own language within the program that you are using, for example if you install it on Javascirpt you can add data to the database with the syntax of javascript, if you install it on python or any other programming language you can write your own programming lanaguage code style to put data inside the database.
+NoSQL has its own language within the program that you are using, for example, if you install it on Javascript you can add data to the database with the syntax of javascript, if you install it on python or any other programming language you can write your own programming language code style to put data inside the database.
 
 
 ### Diffrent SQL databases/hosts
 
 - Oracle
 - Microsoft SQL server
-- PostOgreSQL
+- PostgreSQL
 
 
 ### Diffrent NoSQL databases/hosts
 
-- Mongodb
-- Apache cassandara
+- MongoDB
+- Apache Cassandra
 - Firebase
 
 
@@ -194,21 +194,21 @@ NoSQl has their own language within the program that you are using, for example 
 ### When to use SQL instead of NoSQL
 
 1. You're working with complex queries and reports
-2. You've a hight transaction application
+2. You've a high transaction application
 3. You don't anticipate a lot of changes or growth
 
 
 ### When to use NoSQL instead of SQL
 
 1. You are constantly adding new features, functions, data types
-2. You are not concerned about data consisteny and 100% data integrity
-3. You have a lot of data, many diffrent data types, and your data needs will grow over time
+2. You are not concerned about data consistency and 100% data integrity
+3. You have a lot of data, many different data types, and your data needs will grow over time
 
 
 
 ### Sources
 
-$lookup (aggregation) — MongoDB Manual. (n.d.). Mongodb. Retrieved May 4, 2021, from https://docs.mongodb.com/manual/reference/operator/aggregation/lookup/
+$lookup (aggregation) — MongoDB Manual. (n.d.). MongoDB. Retrieved May 4, 2021, from https://docs.mongodb.com/manual/reference/operator/aggregation/lookup/
 
 
 Verwijzing in de tekst
