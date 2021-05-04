@@ -1,2 +1,180 @@
 # SQL vs NoSQL
 
+During my previous project and the current project for this Minor, I have used diffrent NoSQL programs and I ahve also used the 'old' SQL version where you can do actually the same as the NoSQL version, but besides that there is a diffrent with these two, in this article I will try to figure out what the main diffrence is between these two and when to use them.
+
+
+
+## Some things to keep in mind when looking at SQL and NoSQL:
+
+1. SQL databases are relational, noSQL are non-relational
+2. SQL databases use structured query language and have a predefined schema, noSQL databases have dynamic schemas for unstructured data
+3. SQL databases are vertically scalable, NoSQL databases are horizontally scalable
+4. SQL databases are table based, while NoSQL databases are document, key-value, graph or wide-column stores.
+5. SQL databases are better for multi-row transaction, NoSQl are better for unstructured data like documents or JSON.
+
+
+## Getting data from SQL and NoSQL:
+
+some examples to get data from a SQL database:
+
+
+### Select all
+
+```SQL
+SELECT * FROM Customers; --Getting all customers from the customers table 
+  
+```
+
+### Where
+
+```SQL
+SELECT * FROM Customers where CustomerID = 1;  --Getting all customers from the customers table where id = 1 
+  
+```
+
+### Getting unique values (1 value)
+
+```SQL
+SELECT DISTINCT Country FROM Customers; -- Getting all countries but distinct returns only the value that we haven't seen before
+```
+
+### Operators
+
+```SQL
+SELECT * FROM Customers where City  = 'London' AND Country = 'UK' -- Getting all customers where city is london and country is UK
+
+SELECT * FROM Customers where City  = 'London' OR Country = 'UK' -- Getting all customers where city is london or city is UK
+
+SELECT * FROM Customers where NOT Country = 'London' -- Getting all records except that one that lives in London
+
+```
+
+### Insert
+
+```SQL
+INSERT INTO Customers (CustomerName, ContactName, Address, City, PostalCode, Country) VALUES ('Cardinal','Tom B. Erichsen','Skagen 21','Stavanger','4006','Norway');
+-- Insert data into the customers table with their desired values
+```
+
+### Update
+
+```SQL
+UPDATE Customers SET CustomerName= 'Robert', Country = 'The Netherlands'
+WHERE CustomerID = 93 -- Update the data where customerID is 93
+```
+
+### Delete
+
+```SQL
+DELETE FROM Customers WHERE CustomerID = 93;
+```
+
+### Joins
+
+Getting data from other tables with their Primary key
+
+```SQL
+SELECT Orders.OrderID, Customers.CustomerName, Orders.OrderDate
+FROM Orders
+JOIN Customers
+ON Orders.CustomerID=Customers.CustomerID;
+```
+
+## NoSQL (Mongodb)
+
+```JS
+db.collectionName.find()
+```
+
+### Operators
+
+```JS
+db.inventory.find( {
+    $and: [
+        { $or: [ { qty: { $lt : 10 } }, { qty : { $gt: 50 } } ] },
+        { $or: [ { sale: true }, { price : { $lt : 5 } } ] }
+    ]
+} )
+
+
+db.inventory.find( { qty: { $ne: 20 } } )
+
+```
+
+### Insert
+
+```JS
+    const insertuser = await db.get().collection('user').insertOne({
+      'username': createUsername,
+      'password': passwordHash,
+      'email': createEmail,
+      'gender': '',
+      'age': Math.floor(Math.random() * 30) + 20,
+      'city': 'nowhere',
+      'characteristics': ['none', 'none', 'none'],
+      'picture': 'photo-dummy.png',
+      'likes': [],
+      'dislikes': [],
+      'verified': false,
+      'reqreset': false,
+    });
+```
+
+### Update
+
+```JS
+  const updateUser = await db.get().collection('user').updateOne({
+    '_id': objectId(token),
+  }, {
+    $set: {
+      'reqreset': false,
+      'password': passwordHash,
+    },
+  });
+```
+
+### Delete
+
+```JS
+db.get().collection('first-login').deleteOne({
+      '_id': objectId(req.session.user._id),
+      'email': req.session.user.email,
+    });
+```
+
+
+## The Language
+
+### SQL
+
+SQL databases are using the structured query language (SQL) for defining and manipulationg data.
+
+### NoSQL
+
+NoSQl has their own language within the program that you are using, for example if you install it on Javascirpt you can add data to the database with the syntax of javascript, if you install it on python or any other programming language you can write your own programming lanaguage code style to put data inside the database.
+
+
+### Diffrent SQL databases/hosts
+
+- Oracle
+- Microsoft SQL server
+- PostOgreSQL
+
+
+### Diffrent NoSQL databases/hosts
+
+- Mongodb
+- Apache cassandara
+- Firebase
+
+
+### Sources
+
+
+db.collection.deleteOne() — MongoDB Manual. (n.d.). Mongodb. Retrieved May 4, 2021, from https://docs.mongodb.com/manual/reference/method/db.collection.deleteOne/#mongodb-method-db.collection.deleteOne
+
+
+R. (n.d.). RowinRuizendaal/Chubby-racoon. GitHub. Retrieved May 4, 2021, from https://github.com/RowinRuizendaal/Chubby-racoon/blob/master/routes/src/introduce.js
+
+Smallcombe, M. (2018, November 29). SQL vs NoSQL: 5 Critical Differences. Xplenty. https://www.xplenty.com/blog/the-sql-vs-nosql-difference/#:%7E:text=SQL%20databases%20are%20relational%2C%20NoSQL%20are%20non%2Drelational.&text=NoSQL%20databases%20have%20dynamic%20schemas,graph%20or%20wide%2Dcolumn%20stores.
+
