@@ -142,6 +142,28 @@ db.get().collection('first-login').deleteOne({
     });
 ```
 
+### Join/Lookup
+
+```js
+{
+   $lookup:
+     {
+       from: <collection to join>,
+       localField: <field from the input documents>,
+       foreignField: <field from the documents of the "from" collection>,
+       as: <output array field>
+     }
+}
+```
+The operation would correspond to the following pseudo-SQL statement:
+
+```SQL
+SELECT *, <output array field>
+FROM collection
+WHERE <output array field> IN (SELECT *
+                               FROM <collection to join>
+                               WHERE <foreignField>= <collection.localField>);
+```
 
 ## The Language
 
@@ -168,13 +190,36 @@ NoSQl has their own language within the program that you are using, for example 
 - Firebase
 
 
+
+### When to use SQL instead of NoSQL
+
+1. You're working with complex queries and reports
+2. You've a hight transaction application
+3. You don't anticipate a lot of changes or growth
+
+
+### When to use NoSQL instead of SQL
+
+1. You are constantly adding new features, functions, data types
+2. You are not concerned about data consisteny and 100% data integrity
+3. You have a lot of data, many diffrent data types, and your data needs will grow over time
+
+
+
 ### Sources
 
+$lookup (aggregation) — MongoDB Manual. (n.d.). Mongodb. Retrieved May 4, 2021, from https://docs.mongodb.com/manual/reference/operator/aggregation/lookup/
+
+
+Verwijzing in de tekst
 
 db.collection.deleteOne() — MongoDB Manual. (n.d.). Mongodb. Retrieved May 4, 2021, from https://docs.mongodb.com/manual/reference/method/db.collection.deleteOne/#mongodb-method-db.collection.deleteOne
-
 
 R. (n.d.). RowinRuizendaal/Chubby-racoon. GitHub. Retrieved May 4, 2021, from https://github.com/RowinRuizendaal/Chubby-racoon/blob/master/routes/src/introduce.js
 
 Smallcombe, M. (2018, November 29). SQL vs NoSQL: 5 Critical Differences. Xplenty. https://www.xplenty.com/blog/the-sql-vs-nosql-difference/#:%7E:text=SQL%20databases%20are%20relational%2C%20NoSQL%20are%20non%2Drelational.&text=NoSQL%20databases%20have%20dynamic%20schemas,graph%20or%20wide%2Dcolumn%20stores.
+
+When to Use SQL vs. NoSQL. (n.d.). Integrant. Retrieved May 4, 2021, from https://integrant.com/blog/when-to-use-sql-vs-nosql/
+
+
 
