@@ -211,8 +211,6 @@ NoSQL has its own language within the program that you are using, for example, i
 $lookup (aggregation) — MongoDB Manual. (n.d.). MongoDB. Retrieved May 4, 2021, from https://docs.mongodb.com/manual/reference/operator/aggregation/lookup/
 
 
-Verwijzing in de tekst
-
 db.collection.deleteOne() — MongoDB Manual. (n.d.). Mongodb. Retrieved May 4, 2021, from https://docs.mongodb.com/manual/reference/method/db.collection.deleteOne/#mongodb-method-db.collection.deleteOne
 
 R. (n.d.). RowinRuizendaal/Chubby-racoon. GitHub. Retrieved May 4, 2021, from https://github.com/RowinRuizendaal/Chubby-racoon/blob/master/routes/src/introduce.js
