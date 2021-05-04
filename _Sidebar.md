@@ -20,3 +20,10 @@ Week 3
 * [Summary ...]()
 
 
+Articles
+
+* [SQL vs NoSQL](https://github.com/RowinRuizendaal/weekly-nerd-2021/wiki/article-1)
+* [Article-2](https://github.com/RowinRuizendaal/weekly-nerd-2021/wiki/summary-mirabeau)
+* [Article-3](https://github.com/RowinRuizendaal/weekly-nerd-2021/wiki/summary-mirabeau)
+
+
