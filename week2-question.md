@@ -53,6 +53,20 @@ The Dutch design field isn’t an accurate representation of our society*, but i
 
 ### Do you recognize this as a problem? Should this change?
 
+Yesm I think their are alot of development companies that are ignoring the inclusive designs and just go with the flow, if it works for them, then it works for everyone.. i think this is a bad habbit to have, their reason: we don't really have time to make everything inclusive if we want to grow rapidly or have to make more content each day, the most companies are looking at the checklist of accesibilty and they are just thinking: alright that should be good to go we've checked all the boxes so now the website is accesible for everyone, they are not even testing with certain people but they are just assuming that it is alright.
+
+my opionion about this is that companies with apps/websites that should be accesisble for everyone that it has to be tested with diffrent kind of people, but also the basic things should be implemented right away think about:
+
+- Visitor can tab through the website
+- Reduce motion
+- preffers dark/light theme
+
+Also some of the compnaies as I mentioned are not testing with people so they have not a concrete idea of what they are doing wrong or good, so they will just contiune with the code that they have.
+
 
 ### What kind of team do you like to see yourself working in?
+
+I would like in a team such as where I currently work at [Medialab](https://medialab.co), where the gender is kinda spread for example: we have 4 male persons at the tech side but besides that we also have 2 womans wich are doing design, and one of them is doing both (design & tech). I think this makes the team balanced because the males do have some sort of sterotype behaviour (are more silent, don't really tell that much about them self) while when you are talking with a female the conversation can go all diretions, but even without talking about work I think womans are more open about their life and are more intresseted in yours. Also in my opion they respond much faster then the guys 🤷‍♂️.
+
+I also want to mention that working with people for the same study is helping alot aswell, because you can talk at the same level about accesbility and designs or even UX, this helps alot because you learned the same things and have the same insights and even maybe goals for the website. 
 
