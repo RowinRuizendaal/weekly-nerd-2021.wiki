@@ -17,7 +17,7 @@ Week 2
 Week 3
 
 * [Summary Mirabeau](https://github.com/RowinRuizendaal/weekly-nerd-2021/wiki/summary-mirabeau)
-* [Summary ...]()
+* [Awnser question](https://github.com/RowinRuizendaal/weekly-nerd-2021/wiki/week3-question)
 
 
 Articles
