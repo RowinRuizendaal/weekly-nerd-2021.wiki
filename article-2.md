@@ -1,8 +1,8 @@
 # CSS vs SCSS
 
-## Cascading style sheets (css)
+## Cascading style sheets (CSS)
 
-CSS is a styling language that is used by front-enders (developers) for website development, It is being used to make website more attractive and it is one of the three fundamental keys of web development, the other two are: Javascript and HTML
+CSS is a styling language that is used by front-enders (developers) for website development, It is being used to make the website more attractive and it is one of the three fundamental keys of web development, the other two are: Javascript and HTML
 
 ## CSS syntax
 
@@ -15,32 +15,32 @@ p {
 
 ```
 
-This example will decorate the p tag within our DOM (Document Object model), the P (paragraph) tag will have a color of blue, font-size of 2rem (32px) and it will have a underline as decoration.
+This example will decorate the p tag within our DOM (Document Object Model), the P (paragraph) tag will have a color of blue, font-size of 2rem (32px) and it will have an underline as decoration.
 
 ### Advantages of CSS
 
-1. Consistency: Everyone that is starting with web development is going to use CSS, and knows the basic of CSS, because of this CSS is the tool to use evrywhere on any website.
+1. Consistency: Everyone that is starting with web development is going to use CSS, and knows the basic of CSS, because of this CSS is the tool to use everywhere on any website.
 
-2. Easy: Learning CSS is easy to learn and cimplifies website development, all the css code is in one file and that the same place.
+2. Easy: Learning CSS is easy to learn and simplifies website development, all the CSS code is in one file and that the same place.
 
-3. Speed: CSS is very fast in speed, when the browser loads it acually loads the CSS earlier then the rest, CSS is very lightweight to use since it is only text written to make something more attractive.
+3. Speed: CSS is very fast in speed when the browser loads it actually loads the CSS earlier than the rest, CSS is very lightweight to use since it is the only text written to make something more attractive.
 
-4. Responsive: In 2021 responsiveness is a must for every website, a website needs to be accesbiel from any kind of device that the user is using.
+4. Responsive: In 2021 responsiveness is a must for every website, a website needs to be accessible from any kind of device that the user is using.
 
-5. Crawl: CSS helps in enabling SEO for your site. By incorporating CSS into your web pages, it make it easier for the search engine to locate your page in the search result [Google SEO, Mobile first](https://www.frankwatching.com/archive/2015/04/02/googles-seo-update-is-je-site-al-mobile-friendly-checklist/)
+5. Crawl: CSS helps in enabling SEO for your site. By incorporating CSS into your web pages, it makes it easier for the search engine to locate your page in the search result [Google SEO, Mobile first](https://www.frankwatching.com/archive/2015/04/02/googles-seo-update-is-je-site-al-mobile-friendly-checklist/)
 
 
 
 ### Disadvantages of CSS
 
-1. There are many versions of CSS like: CSS1, CSS2, CSS2.1 & CSS3, if you are new to CSS this may something that can cause confussion on what kind of version the best is to begin with.
+1. There are many versions of CSS like CSS1, CSS2, CSS2.1 & CSS3, if you are new to CSS this may something that can cause confusion on what kind of version the best is, to begin with.
 
-2. Cross-browser: If it works on one browser, it doesn't mean that it works on every other browser, there are diffrent browsers that can see read the CSS otherwise then the other browser for example: you have a Chromium browser and a 'Firefox browser' witch is not a chromium browser, the CSS may be confussing for the browser and is displaying something else then your browser you are testing with.
+2. Cross-browser: If it works on one browser, it doesn't mean that it works on every other browser, there are different browsers that can see read the CSS otherwise than the other browser for example you have a Chromium browser and a 'Firefox browser' witch is not a chromium browser, the CSS may be confusing for the browser and is displaying something else then the browser you are testing with.
 
 
 ## Sassy cascading style sheets (SCSS)
 
-SCSS is a preprocessor language that is interrupted or compiled into CSS. It is a special type of SASS(Syntactically Awesome Style Sheets). Scripting of SCSS is done in Saasscript. SCSS contains all the features of CSS with a few extra added on speciality features as well.
+SCSS is a preprocessor language that is interrupted or compiled into CSS. It is a special type of SASS(Syntactically Awesome Style Sheets). Scripting of SCSS is done in Saasscript. SCSS contains all the features of CSS with a few extras added on specialty features as well.
 
 
 ## SCSS syntax
@@ -74,7 +74,7 @@ SCSS is a preprocessor language that is interrupted or compiled into CSS. It is 
 
 ### Advantage of SCSS
 
-1. With SCSS you are writing less css code, because you can nest your code
+1. With SCSS you are writing less CSS code, because you can nest your code
 
 2. It has good documentation that you can find [here](https://sass-lang.com/documentation)
 
@@ -85,7 +85,7 @@ SCSS is a preprocessor language that is interrupted or compiled into CSS. It is 
 
 1. Debugging SCSS is twice as hard as programming
 
-2. Larger CSS files, Since you can import diffrent SCSS files with each other everything is nested somewhere else wich can use to larger CSS files
+2. Larger CSS files, Since you can import different SCSS files with each other everything is nested somewhere else which can use for larger CSS files
 
 3. Loss of benefits: Using Sass may cause losing benefits of the browser's built-in element inspector
 
@@ -93,11 +93,11 @@ SCSS is a preprocessor language that is interrupted or compiled into CSS. It is 
 
 ## Comparing CSS with SCSS
 
-1. SCSS is using less code then CSS because of that the code is being loaded faster
+1. SCSS is using less code than CSS because that the code is being loaded faster
 
 2. SCSS supports nesting
 
-3. If your project is growing with a big scale, the downside of CSS is that you can't really see that well where you had written that piece of code (styling)
+3. If your project is growing on a big scale, the downside of CSS is that you can't really see that well where you had written that piece of code (styling)
 
 
 > Styling with SASS = 150% increase in productivity (when compared to CSS)
