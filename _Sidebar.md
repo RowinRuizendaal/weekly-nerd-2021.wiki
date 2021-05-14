@@ -24,6 +24,6 @@ Articles
 
 * [SQL vs NoSQL](https://github.com/RowinRuizendaal/weekly-nerd-2021/wiki/article-1)
 * [CSS vs SCSS](https://github.com/RowinRuizendaal/weekly-nerd-2021/wiki/article-2)
-* [Article-3](https://github.com/RowinRuizendaal/weekly-nerd-2021/wiki/article-2)
+* [CSS is more difficult than you think](https://github.com/RowinRuizendaal/weekly-nerd-2021/wiki/article-3)
 
 
