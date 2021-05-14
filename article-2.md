@@ -105,6 +105,14 @@ SCSS is a preprocessor language that is interrupted or compiled into CSS. It is 
 [quote from](https://youtu.be/G_Dolh3BL6g?t=52)
 
 
+## my opinion about using SQL or NoSQL
+
+I think the best way to start programming is to start with HTMl/CSS and javascript, css contains the basics that almost everyone knows when they are starting to work for a company as programmer/front-ender, besides that everyone knows it CSS is alot bigger and difficultier then you think! Each time they are updating new things about css, for example have you ever heard of : ```.marker: {} ``` or anything within this [list](https://css-tricks.com/almanac/properties/) it contains alot of 'unknow things' even the day today, I dont know all of the properties that css has to offer.
+
+So I think the best way to start is when you are new and learning css, if you get the hang of css it is possible to migrate to SCSS, when you are using scss for this first time you will notice that it is a big diffrence on how to use them both.
+
+
+
 
 ### Sources
 
