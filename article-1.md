@@ -218,6 +218,7 @@ The difference between those two became clearer each time I made a project with 
 I think the mysql setup is better then the NoSQl version, because for example taking firebase you are losing a lot of time when you try to setup it up at first, needing multiple permissions in your google cloud before you can even start, with SQL you just have the install the mysql software from the offical website, and you are good to go, even if you want multiple databases, it is very easy to have and easy to go.
 
 
+
 ### Sources
 
 $lookup (aggregation) — MongoDB Manual. (n.d.). MongoDB. Retrieved May 4, 2021, from https://docs.mongodb.com/manual/reference/operator/aggregation/lookup/
