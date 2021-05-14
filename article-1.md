@@ -194,7 +194,7 @@ NoSQL has its own language within the program that you are using, for example, i
 ### When to use SQL instead of NoSQL
 
 1. You're working with complex queries and reports
-2. You've a high transaction application
+2. You have a high transaction application
 3. You don't anticipate a lot of changes or growth
 
 
@@ -207,11 +207,11 @@ NoSQL has its own language within the program that you are using, for example, i
 
 
 
-### my opionion about using SQl or NoSQl
+### my opinion about using SQL or NoSQL
 
-I think the use of SQL is much better while you are working on much bigger projects or even projects that you keep developing for a long period of time, meanwhile I will prefer the noSQL variant when you are needing a database for a shorter period of time or if you dont really rely on the relational database structure.
+I think the use of SQL is much better while you are working on much bigger projects or even projects that you keep developing for a long period of time, meanwhile, I will prefer the NoSQL variant when you are needing a database for a shorter period of time or if you don't really rely on the relational database structure.
 
-The diffrence between those two became clearer each time I made a project with noSQL, and since I already had some experiences in MYSQL it came as a confussion as first, because I know how to get the data from the mysql point of view, but I couldn't get the data from the database with the nosql variant.
+The difference between those two became clearer each time I made a project with NoSQL, and since I already had some experiences in MYSQL it came as confusion at first, because I know how to get the data from the MySQL point of view, but I couldn't get the data from the database with the NoSQL variant.
 
 
 ### Sources
