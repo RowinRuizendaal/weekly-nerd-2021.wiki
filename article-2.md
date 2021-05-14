@@ -74,7 +74,7 @@ SCSS is a preprocessor language that is interrupted or compiled into CSS. It is 
 
 ### Advantage of SCSS
 
-1. With SCSS you are writing less CSS code, because you can nest your code
+1. With SCSS you are writing less CSS code because you can nest your code
 
 2. It has good documentation that you can find [here](https://sass-lang.com/documentation)
 
@@ -107,9 +107,9 @@ SCSS is a preprocessor language that is interrupted or compiled into CSS. It is 
 
 ## my opinion about using SQL or NoSQL
 
-I think the best way to start programming is to start with HTMl/CSS and javascript, css contains the basics that almost everyone knows when they are starting to work for a company as programmer/front-ender, besides that everyone knows it CSS is alot bigger and difficultier then you think! Each time they are updating new things about css, for example have you ever heard of : ```.marker: {} ``` or anything within this [list](https://css-tricks.com/almanac/properties/) it contains alot of 'unknow things' even the day today, I dont know all of the properties that css has to offer.
+I think the best way to start programming is to start with HTML/CSS and javascript, CSS contains the basics that almost everyone knows when they are starting to work for a company as a programmer/front-ender, besides that everyone knows it CSS is a lot bigger and difficulties then you think! Each time they are updating new things about CSS, for example, have you ever heard of: ```.marker: {} ``` or anything within this [list](https://css-tricks.com/almanac/properties/) it contains a lot of 'unknown things' even the day today, I don't know all of the properties that CSS has to offer.
 
-So I think the best way to start is when you are new and learning css, if you get the hang of css it is possible to migrate to SCSS, when you are using scss for this first time you will notice that it is a big diffrence on how to use them both.
+So I think the best way to start is when you are new and learning CSS, if you get the hang of CSS it is possible to migrate to SCSS, when you are using SCSS for this first time you will notice that it is a big difference on how to use them both.
 
 
 
