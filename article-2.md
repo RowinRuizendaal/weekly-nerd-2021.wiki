@@ -19,7 +19,7 @@ This example will decorate the p tag within our DOM (Document Object Model), the
 
 ### Advantages of CSS
 
-1. Consistency: Everyone that is starting with web development is going to use CSS, and knows the basic of CSS, because of this CSS is the tool to use everywhere on any website.
+1. Consistency: Everyone that is starting with web development is going to use CSS, and knows the basics of CSS, because of this CSS is the tool to use everywhere on any website.
 
 2. Easy: Learning CSS is easy to learn and simplifies website development, all the CSS code is in one file and that the same place.
 
@@ -105,16 +105,16 @@ SCSS is a preprocessor language that is interrupted or compiled into CSS. It is 
 [quote from](https://youtu.be/G_Dolh3BL6g?t=52)
 
 
-## my opinion about css or SCSS
+## my opinion about CSS or SCSS
 
 I think the best way to start programming is to start with HTML/CSS and javascript, CSS contains the basics that almost everyone knows when they are starting to work for a company as a programmer/front-ender, besides that everyone knows it CSS is a lot bigger and difficulties then you think! Each time they are updating new things about CSS, for example, have you ever heard of: ```.marker: {} ``` or anything within this [list](https://css-tricks.com/almanac/properties/) it contains a lot of 'unknown things' even the day today, I don't know all of the properties that CSS has to offer.
 
 So I think the best way to start is when you are new and learning CSS, if you get the hang of CSS it is possible to migrate to SCSS, when you are using SCSS for this first time you will notice that it is a big difference on how to use them both.
 
 
-## My experience with scss during the minor:
+## My experience with SCSS during the minor:
 
-To begin with SCSS I've downloaded a new [visual studio code plugin](https://marketplace.visualstudio.com/items?itemName=ritwickdey.live-sass) wich granted me the power of scss without download any packages, the plugin allowed me to write SCSS and compiled it and built it in a seperate css file. if you are curious about the css file that was built you can check it out here:
+To begin with, SCSS I've downloaded a new [visual studio code plugin](https://marketplace.visualstudio.com/items?itemName=ritwickdey.live-sass) which granted me the power of SCSS without download any packages, the plugin allowed me to write SCSS and compiled it, and built it in a separate CSS file. if you are curious about the CSS file that was built you can check it out here:
 
 [SCSS compiled](https://github.com/RowinRuizendaal/Multiplayer-Snake/blob/feature/individual-project/public/css/main.css)
 
@@ -126,9 +126,9 @@ An example of SCSS
 
 ![sql](assets/scss-2.png)
 
-An example of the SCSS being compiled to css
+An example of the SCSS being compiled to CSS
 
-As we can see the css file is getting bigger and bigger, while writing scss keeps a better overview, provides sometimes a fallback for browsers, this way we can write faster css then we could do it before.
+As we can see the CSS file is getting bigger and bigger, while writing SCSS keeps a better overview, provides sometimes a fallback for browsers, this way we can write faster CSS than we could do it before.
 
 ## Usage of variables 
 
@@ -158,7 +158,7 @@ section {
 
 ### SCSS functions
 
-SCSS also supports the use of custom fucntions which accept parameter and are used to prevent unused repetitions, these functions are knows as mixins
+SCSS also supports the use of custom functions which accept the parameter and are used to prevent unused repetitions, these functions are known as mixins
 
 ```scss
 /// Return a copy of $list with all elements for which $condition returns `true`
@@ -200,9 +200,9 @@ nav ul {
 }
 ```
 
-will be in css:
+will be in CSS:
 
-```css
+```CSS
 
 nav ul {
   margin: 0;
@@ -236,9 +236,9 @@ nav ul li {
 
 ```
 
-## Error in scss
+## Error in SCSS
 
-```scss
+```SCSS
 
 @mixin reflexive-position($property, $value) {
   @if $property != left and $property != right {
@@ -247,7 +247,7 @@ nav ul li {
 
 ```
 
-## Warn in scss
+## Warn in SCSS
 
 ```scss
 @mixin prefix($property, $value, $prefixes) {
