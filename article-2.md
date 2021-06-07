@@ -105,18 +105,179 @@ SCSS is a preprocessor language that is interrupted or compiled into CSS. It is 
 [quote from](https://youtu.be/G_Dolh3BL6g?t=52)
 
 
-## my opinion about using SQL or NoSQL
+## my opinion about css or SCSS
 
 I think the best way to start programming is to start with HTML/CSS and javascript, CSS contains the basics that almost everyone knows when they are starting to work for a company as a programmer/front-ender, besides that everyone knows it CSS is a lot bigger and difficulties then you think! Each time they are updating new things about CSS, for example, have you ever heard of: ```.marker: {} ``` or anything within this [list](https://css-tricks.com/almanac/properties/) it contains a lot of 'unknown things' even the day today, I don't know all of the properties that CSS has to offer.
 
 So I think the best way to start is when you are new and learning CSS, if you get the hang of CSS it is possible to migrate to SCSS, when you are using SCSS for this first time you will notice that it is a big difference on how to use them both.
 
 
+## My experience with scss during the minor:
+
+To begin with SCSS I've downloaded a new [visual studio code plugin](https://marketplace.visualstudio.com/items?itemName=ritwickdey.live-sass) wich granted me the power of scss without download any packages, the plugin allowed me to write SCSS and compiled it and built it in a seperate css file. if you are curious about the css file that was built you can check it out here:
+
+[SCSS compiled](https://github.com/RowinRuizendaal/Multiplayer-Snake/blob/feature/individual-project/public/css/main.css)
+
+[SCSS source](https://github.com/RowinRuizendaal/Multiplayer-Snake/blob/feature/individual-project/public/css/main.scss)
+
+![sql](assets/scss-1.png)
+
+An example of SCSS
+
+![sql](assets/scss-2.png)
+
+An example of the SCSS being compiled to css
+
+As we can see the css file is getting bigger and bigger, while writing scss keeps a better overview, provides sometimes a fallback for browsers, this way we can write faster css then we could do it before.
+
+## Usage of variables 
+
+### css
+
+:root {
+  --main-bg-color: brown;
+}
+
+```css
+section {
+    background-color: var(--main-bg-color)
+}
+```
+
+
+### SCSS
+
+```scss
+$background: brown
+
+section {
+    background-color: $background
+}
+
+```
+
+### SCSS functions
+
+SCSS also supports the use of custom fucntions which accept parameter and are used to prevent unused repetitions, these functions are knows as mixins
+
+```scss
+/// Return a copy of $list with all elements for which $condition returns `true`
+@function remove-where($list, $condition) {
+  $new-list: ();
+  $separator: list.separator($list);
+  @each $element in $list {
+    @if not meta.call($condition, $element) {
+      $new-list: list.append($new-list, $element, $separator: $separator);
+    }
+  }
+  @return $new-list;
+}
+
+```
+
+```scss
+SCSS SYNTAX
+@mixin reset-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+@mixin horizontal-list {
+  @include reset-list;
+
+  li {
+    display: inline-block;
+    margin: {
+      left: -2px;
+      right: 2em;
+    }
+  }
+}
+
+nav ul {
+  @include horizontal-list;
+}
+```
+
+will be in css:
+
+```css
+
+nav ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+nav ul li {
+  display: inline-block;
+  margin-left: -2px;
+  margin-right: 2em;
+}
+
+
+```
+
+### if statements in scss
+
+```scss
+@mixin square($size, $radius: 0) {
+  width: $size;
+  height: $size;
+
+  @if $radius != 0 {
+    border-radius: $radius;
+  }
+}
+
+.avatar {
+  @include square(100px, $radius: 4px);
+}
+
+```
+
+## Error in scss
+
+```scss
+
+@mixin reflexive-position($property, $value) {
+  @if $property != left and $property != right {
+    @error "Property #{$property} must be either left or right.";
+  }
+
+```
+
+## Warn in scss
+
+```scss
+@mixin prefix($property, $value, $prefixes) {
+  @each $prefix in $prefixes {
+    @if not index($known-prefixes, $prefix) {
+      @warn "Unknown prefix #{$prefix}.";
+    }
+
+    -#{$prefix}-#{$property}: $value;
+  }
+  #{$property}: $value;
+}
+
+.tilt {
+  // Oops, we typo'd "webkit" as "wekbit"!
+  @include prefix(transform, rotate(15deg), wekbit ms);
+}
+
+```
 
 
 ### Sources
 
+Brad Hussey. (2016, December 8). Sass vs. CSS: Which is Faster!? Let’s race them and see. YouTube. https://www.youtube.com/watch?t=52%29&v=G_Dolh3BL6g&feature=youtu.be
+
 Casey, K. (2021, April 23). Difference between CSS and SCSS. Codersera.Com. https://codersera.com/blog/difference-between-css-and-scss/
 
-Hussey, B. (2016, December 8). Sass vs. CSS: Which is Faster!? Let’s race them and see. YouTube. https://www.youtube.com/watch?t=52%29&v=G_Dolh3BL6g&feature=youtu.be
+Sass: Functions. (n.d.). Https://Sass-Lang.Com. Retrieved June 7, 2021, from https://sass-lang.com/documentation/values/functions
+
+Sass: @mixin and @include. (n.d.). Https://Sass-Lang.Com/. Retrieved June 7, 2021, from https://sass-lang.com/documentation/at-rules/mixin
+
+
 
