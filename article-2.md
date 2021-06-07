@@ -134,11 +134,11 @@ As we can see the CSS file is getting bigger and bigger, while writing SCSS keep
 
 ### css
 
+```css
 :root {
   --main-bg-color: brown;
 }
 
-```css
 section {
     background-color: var(--main-bg-color)
 }
@@ -158,7 +158,7 @@ section {
 
 ### SCSS functions
 
-SCSS also supports the use of custom functions which accept the parameter and are used to prevent unused repetitions, these functions are known as mixins
+SCSS also supports the use of custom functions that accept the parameter and are used to prevent unused repetitions, these functions are known as mixins
 
 ```scss
 /// Return a copy of $list with all elements for which $condition returns `true`
