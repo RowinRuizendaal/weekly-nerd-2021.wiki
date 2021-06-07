@@ -268,6 +268,8 @@ nav ul li {
 
 ```
 
+As we can see we have unlimited choices within SCSS, this will prevent us from error handling when the project is getting bigger and bigger, also it will be handy for new developers who access the stylesheet for the first time, they will be provided with feedback, this will cause a reduce of time while debugging css. Meanwhile in css it can take a bit longer for us to find that specific bug.
+
 
 ### Sources
 
