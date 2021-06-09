@@ -273,7 +273,7 @@ nav ul li {
 As we can see we have unlimited choices within SCSS, this will prevent us from error handling when the project is getting bigger and bigger, also it will be handy for new developers who access the stylesheet for the first time, they will be provided with feedback, this will cause a reduction of time while debugging CSS. Meanwhile, in CSS it can take a bit longer for us to find that specific bug.
 
 
-So you might wonder if I preffer CSS or SCSS, well after I did my research I found out that SCSS can do alot more than just CSS, SCSS also has alot of features wich I never heared of before and I will definitelly try these ones out later.
+So you might wonder if I prefer CSS or SCSS, well after I did my research I found out that SCSS can do a lot more than just CSS, SCSS also has a lot of features that I never heard of before and I will definitely try these ones out later.
 
 I think the use of SCSS is much better for growing projects and is handy to maintain structure in your projects, CSS seems more like a styling thing to have for a personal project.
 
