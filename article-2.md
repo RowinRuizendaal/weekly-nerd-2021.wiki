@@ -1,6 +1,6 @@
 # CSS vs SCSS
 
-During my study, my first thing that we are taught is basic CSS, how to style website and how make it responsive with media queries or using flexbox/grid, but when I did my first internship I discoverd that companies are using SCSS, wich had me a bit confused because SCSS looked alot like CSS and it did not made sense for me wheter I should be using CSS or SCSS, in this article I will discover what the advantages or Disadvantages are with CSS & SCSS.
+During my study, the first thing that we are taught is basic CSS, how to style a website and how to make it responsive with media queries or using flexbox/grid, but when I did my first internship I discovered that companies are using SCSS, which had me a bit confused because SCSS looked a lot like CSS and it did not make sense for me whether I should be using CSS or SCSS, in this article I will discover what the advantages or Disadvantages are with CSS & SCSS.
 
 ## Cascading style sheets (CSS)
 
