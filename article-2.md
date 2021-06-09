@@ -1,5 +1,7 @@
 # CSS vs SCSS
 
+During my study, my first thing that we are taught is basic CSS, how to style website and how make it responsive with media queries or using flexbox/grid, but when I did my first internship I discoverd that companies are using SCSS, wich had me a bit confused because SCSS looked alot like CSS and it did not made sense for me wheter I should be using CSS or SCSS, in this article I will discover what the advantages or Disadvantages are with CSS & SCSS.
+
 ## Cascading style sheets (CSS)
 
 CSS is a styling language that is used by front-enders (developers) for website development, It is being used to make the website more attractive and it is one of the three fundamental keys of web development, the other two are: Javascript and HTML
