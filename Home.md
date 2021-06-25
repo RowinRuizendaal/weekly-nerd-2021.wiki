@@ -1,1 +1,1 @@
-Welcome to the functional-programming wiki!
+Welcome to the weekly-nerd wiki!
